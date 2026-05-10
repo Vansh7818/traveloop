@@ -1,45 +1,170 @@
-# Traveloop
+# ✈️ TravelLoop
 
-Traveloop is a personalized, intelligent, and collaborative platform that transforms the way individuals plan and experience travel. 
+TravelLoop is an AI-powered collaborative travel planning platform designed to simplify and personalize the entire trip planning experience.
 
-## Features
-- Create customized multi-city itineraries
-- Assign travel dates, activities, and budgets
-- Discover activities and destinations through search
-- Receive cost breakdowns and visual calendars
-- Share plans publicly or with friends
-
-## Tech Stack
-- **Frontend**: React, Vite, TypeScript, Zustand, Tailwind / CSS Modules, Framer Motion
-- **Backend**: Node.js, Express, TypeScript
-- **Database**: SQLite with Prisma ORM
+Instead of managing scattered spreadsheets, notes, and chats, TravelLoop enables users to create smart itineraries, organize trips collaboratively, manage budgets, and discover destinations — all in one place.
 
 ---
 
-## How to Run the Project
+# 🚀 Problem Statement
 
-Since this is a full-stack application, you need to run both the frontend and backend servers simultaneously.
+Planning trips with friends or family is often chaotic:
 
-### 1. Start the Backend Server
-The backend serves the API and manages the SQLite database.
-Open a terminal and run the following commands:
+* Multiple apps are needed for budgeting, planning, and coordination
+* Itineraries become difficult to manage
+* Budget tracking is confusing
+* Collaboration between travelers is limited
+* Existing tools lack personalization and real-time flexibility
+
+TravelLoop solves this by providing a centralized, intelligent, and collaborative trip planning ecosystem.
+
+---
+
+# ✨ Key Features
+
+## 🗺️ Smart Itinerary Builder
+
+* Create multi-city travel plans
+* Organize destinations day-wise
+* Add activities and schedules
+
+## 👥 Collaborative Planning
+
+* Share trips with friends
+* Collaboratively manage itineraries
+* Public/private trip visibility
+
+## 💰 Budget Management
+
+* Expense tracking
+* Cost estimation
+* Travel budget breakdowns
+
+## 🔍 Destination Discovery
+
+* Search destinations and activities
+* Explore travel suggestions
+* Personalized travel experiences
+
+## 📅 Travel Scheduling
+
+* Visual calendar-based planning
+* Trip duration management
+* Activity timeline organization
+
+## 🔐 Authentication System
+
+* Secure login/signup system
+* User profile management
+
+---
+
+# 🧠 Tech Stack
+
+## Frontend
+
+* React
+* Vite
+* TypeScript
+* Zustand
+* Framer Motion
+* CSS Modules / Tailwind CSS
+
+## Backend
+
+* Node.js
+* Express.js
+* TypeScript
+
+## Database & ORM
+
+* SQLite
+* Prisma ORM
+
+---
+
+# 🏗️ Project Architecture
+
+```text
+Frontend (React + Vite)
+        ↓
+REST API (Express + TypeScript)
+        ↓
+Prisma ORM
+        ↓
+SQLite Database
+```
+
+---
+
+# ⚙️ Installation & Setup
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/Vansh7818/traveloop.git
+cd traveloop
+```
+
+---
+
+## 2️⃣ Backend Setup
+
+Open terminal 1:
+
 ```bash
 cd backend
 npm install
 npm run dev
 ```
-The backend server will start on `http://localhost:3000`.
 
-### 2. Start the Frontend Server
-The frontend is the React web application that users interact with.
-Open a second, separate terminal and run the following commands:
+Backend runs on:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 3️⃣ Frontend Setup
+
+Open terminal 2:
+
 ```bash
 cd frontend
 npm install
 npm run dev
 ```
-The frontend server will start on `http://localhost:5173`.
+
+Frontend runs on:
+
+```text
+http://localhost:5173
+```
 
 ---
 
-*Note: Make sure you have Node.js installed on your machine.*
+# 📌 Future Enhancements
+
+* AI-generated travel recommendations
+* Real-time collaborative editing
+* Google Maps integration
+* Hotel and flight integration APIs
+* Expense splitting system
+* Mobile application support
+* Chat system for travelers
+
+---
+
+# 🎯 Hackathon Vision
+
+TravelLoop aims to become a next-generation intelligent travel ecosystem where trip planning becomes collaborative, automated, and stress-free.
+
+---
+
+# 👨‍💻 Developer
+
+Developed by Vansh Jain
+
+GitHub:
+https://github.com/Vansh7818
