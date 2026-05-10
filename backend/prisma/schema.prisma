@@ -1,0 +1,73 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String
+  trips     Trip[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Trip {
+  id          String   @id @default(uuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+  name        String
+  description String?
+  startDate   DateTime
+  endDate     DateTime
+  coverImage  String?
+  isPublic    Boolean  @default(false)
+  stops       Stop[]
+  checklists  ChecklistItem[]
+  notes       Note[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Stop {
+  id         String   @id @default(uuid())
+  tripId     String
+  trip       Trip     @relation(fields: [tripId], references: [id])
+  city       String
+  startDate  DateTime
+  endDate    DateTime
+  orderIndex Int
+  activities Activity[]
+}
+
+model Activity {
+  id        String   @id @default(uuid())
+  stopId    String
+  stop      Stop     @relation(fields: [stopId], references: [id])
+  name      String
+  type      String   // e.g., 'Sightseeing', 'Food', 'Transport'
+  cost      Float    @default(0)
+  duration  Int?     // in minutes
+  time      DateTime?
+}
+
+model ChecklistItem {
+  id       String  @id @default(uuid())
+  tripId   String
+  trip     Trip    @relation(fields: [tripId], references: [id])
+  item     String
+  category String? // e.g., 'Clothing', 'Electronics'
+  isPacked Boolean @default(false)
+}
+
+model Note {
+  id      String   @id @default(uuid())
+  tripId  String
+  trip    Trip     @relation(fields: [tripId], references: [id])
+  content String
+  date    DateTime @default(now())
+}
